@@ -30,7 +30,7 @@
 | Project | Description | Link |
 |--------|------------|------|
 | 🍔 Food Billing System | Php + myphpadmin | [View](https://the-hungry-house.gt.tc/?i=1) |
-| 🏠 Get Pass System | Visitor management | [View](#) |
+| 🏠 Get Pass System | Visitor management | [View]([#](https://github.com/Ramanshu87/apartment-visitor-entry-systems)) |
 
 ---
 
